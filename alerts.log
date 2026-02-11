@@ -1,0 +1,4 @@
+10.0.0.5 -> 13 failed attempts | severity: MEDIUM
+192.168.1.20 -> 34 failed attempts | severity: HIGH
+192.168.1.10 -> 27 failed attempts | severity: HIGH
+10.0.0.50 -> 116 failed attempts | severity: HIGH
